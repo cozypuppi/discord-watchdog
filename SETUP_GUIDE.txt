@@ -1,0 +1,38 @@
+=================================================================
+DISCORD WATCHDOG - COMPLETE GUIDE & INSTALLATION NOTES
+=================================================================
+
+1. WHAT DISCORD WATCHDOG DOES:
+- 24/7 Auto-Relaunch: Checks every 5 seconds and automatically reopens Discord if it closes or crashes.
+- Anti-Sleep & Anti-AFK in Voice Calls: Keeps your MacBook awake during Discord voice channels (caffeinate + passive mouse heartbeat after 90 seconds of inactivity) without ever locking your keyboard.
+- 90-Second Idle Amber Dot: Displays a small amber dot in the bottom-right corner of the menu bar icon after 90 seconds of inactivity, and clears it immediately when you move your mouse or type.
+- Optional Vencord Auto-Patcher: Downloads the newest macOS Discord updates and automatically re-patches Vencord only when Discord is minimized or closed and your mic is inactive.
+
+2. INSTALLATION & VENCORD PROMPTS:
+- Double-click "Install Discord Watchdog.command" to install.
+- If Vencord is NOT already installed on your Mac, the installer will ask you these questions:
+   1) Do you know what Vencord is and how to use it? (Y/N)
+   2) Would you like to install Vencord on your computer now? (Y/N)
+   3) Do you want to use Vencord auto-patching with this Watchdog? (Y/N)
+- NOTE: If you already have Vencord installed on your computer, the installer detects it automatically and will skip these questions.
+
+3. HOW TO TURN DISCORD WATCHDOG OFF:
+- 1) Click the Discord Watchdog icon in your top-right menu bar and click "Turn Watchdog OFF".
+- 2) This stops all background activity, unregisters it from login items, and quits completely (the icon will leave your menu bar).
+
+4. HOW TO TURN DISCORD WATCHDOG BACK ON:
+- 1) Press Command + Space, type "Discord Watchdog", and press Enter (or open it from /Applications).
+- 2) It will automatically turn back ON and return to your menu bar.
+
+5. HOW TO RESET DISCORD WATCHDOG (NO MANUAL STEPS):
+- If you have any issues, take the menu icon and click "Reset Watchdog".
+- It will automatically stop and relaunch itself into your menu bar without you having to do anything.
+
+6. REQUIRED MACOS PERMISSIONS:
+- System Events popup: Click Allow (checks if Discord window is open).
+- App Management popup: Click Allow (updates Discord and Vencord).
+- Accessibility popup: Open System Settings -> Privacy & Security -> Accessibility -> Toggle ON Terminal, zsh, and Discord Watchdog.
+
+7. HOW TO UNINSTALL COMPLETELY:
+- Click the Discord Watchdog icon in your top-right menu bar and click "Uninstall Watchdog".
+- It automatically unregisters background permissions, removes itself from /Applications and Login Items, and quits completely.
